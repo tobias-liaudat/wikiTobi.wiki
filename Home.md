@@ -1,1 +1,2 @@
-Welcome to the wikiTobi wiki!
+Hi there! Welcome to the wikiTobi!
+
