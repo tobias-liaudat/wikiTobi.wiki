@@ -1,1 +1,1 @@
-http://colah.github.io/
+A friendly and intuitive [blog](http://colah.github.io/) that cover many aspects of deep learning.
