@@ -79,4 +79,12 @@ There are some experiments playing with different variables of the problem. For 
 
 - How the batch size affects the *connectedness* of the manifold. If the number of samples used (batch size) is too small, when using a stochastic gradient descend, the manifold represented is not sufficiently sampled and parts that should be connected disconnect with the transformations. On the other side, if more samples are used, the manifold rest connected but the training is slower.
 
-- The number of layers used in the network. This 
+- The number of layers used in the network. The number of layer is more complex than a parametrization of the *Dt* (step) as seen before due to the non linearity. However, it is still related and if a small number of layers is used, the *Dt* is too large to properly separate the data. (Taking this with a *lot* of *precaution*, it can be *though
+* as the discretization step of a finite difference approximation.
+
+
+# To end
+
+- The first author PhD thesis has the same name and is found [here](https://etda.libraries.psu.edu/files/final_submissions/16818)).
+
+- There is another interesting [paper](https://arxiv.org/pdf/1806.03751.pdf) of the author where they give a state space representation of the Deep NN.
