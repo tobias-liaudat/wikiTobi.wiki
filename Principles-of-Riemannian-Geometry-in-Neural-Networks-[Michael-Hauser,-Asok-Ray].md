@@ -18,10 +18,13 @@ There are interconnections between the different layers. A standard feedforward 
 
 - *x^{l+1}* := *f(x^{l};l)* 
 
+where it follows that the *f()* function is a composition of an affine transformation and a non linear activation function as *tanh* or ReLU.
+
 The ResNets can have connections as:
 
 - *x^{l+1}* ~= *x^{l}* + *f(x^{l};l)Dt*
-
-where *Dt* is delta t.
+- *dx^{l}* := *x^{l+1}* - *x^{l}* ~= *f(x^{l};l)Dt*
+ 
+where *Dt* is delta t. This is a first order forward difference approximation of a *C1* coordinate transformation and it has a *O(Dt)* error. 
 
 
