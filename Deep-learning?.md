@@ -7,9 +7,9 @@
 
 NIPS 2017:
 
-**Principles of Riemannian Geometry in Neural Networks** [[pdf]](https://papers.nips.cc/paper/6873-principles-of-riemannian-geometry-in-neural-networks.pdf)
+**Principles of Riemannian Geometry in Neural Networks** [[pdf]](https://papers.nips.cc/paper/6873-principles-of-riemannian-geometry-in-neural-networks.pdf) [[myNotes]](https://github.com/tobias-liaudat/wikiTobi/wiki/Principles-of-Riemannian-Geometry-in-Neural-Networks)
 
-*Michael Hauser, Asok Ray*
+*Michael Hauser, Asok Ray* (Link to Michael Hauser PhD thesis [here](https://etda.libraries.psu.edu/files/final_submissions/16818))
 
 read: 08/01/2019
 
