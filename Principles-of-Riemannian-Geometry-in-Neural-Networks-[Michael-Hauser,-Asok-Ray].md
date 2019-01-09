@@ -1,6 +1,6 @@
-From the conference NIPS 2017.
+**From the conference NIPS 2017.**
 
-Interesting paper.
+**Interesting paper.**
 
 
 ***
