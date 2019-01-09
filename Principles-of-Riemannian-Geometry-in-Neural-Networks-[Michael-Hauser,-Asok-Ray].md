@@ -8,6 +8,6 @@ Interesting paper.
 
 First it shows that ResNets (Residual Neural Networks) are finite difference approximations to dynamical systems of ODEs (Ordinary Differential Equations).
 
-![resnet](https://github.com/tobias-liaudat/wikiTobi/blob/master/images/deep-learning/ResNet.png&s=200)
+![resnet](https://github.com/tobias-liaudat/wikiTobi/blob/master/images/deep-learning/ResNet.png & s=200)
 
 
