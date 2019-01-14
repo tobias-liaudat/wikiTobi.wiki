@@ -20,7 +20,7 @@ Imposing a *Ck* smooth architecture will have a *kth* order system for each of t
 
 Finally, they also check (numerically) that the perturbation approach they take is valid when using a high order of smoothness. The perturbation expansion they want to validate is the following one:
 
-*x^{l+1} = x^{l} + sig^{l}(x^{l}) dl + O(dl^2)*
+*x^{l+1} = x^{l} + sigma^{l}(x^{l}) dl + O(dl^2)* (*sigma* is the activation function and *dl* is the "discretization step")
  
 
 # Ideas
