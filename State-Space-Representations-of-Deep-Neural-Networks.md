@@ -16,7 +16,12 @@ In this paper they formulate the state space model for a *Ck* smooth ResNet. The
 
 They check that by defining the state space model of *Ck* smoothness they can explain the behavior of some ResNets. In particular, why a *C1* architecture cannot linearly separate a given dataset while a *C2* architecture can. The first architecture has only one state variable while the second architecture has two, always maintaining the same number of layers and the width of the network.
 
-Imposing a *Ck* smooth architecture will have a *kth* order system for each of the network layer mapping to *R^{k x d}* instead of *R^{d}* for the case of *C1*. This means that the weight matrix for transforming the equivalent first order system
+Imposing a *Ck* smooth architecture will have a *kth* order system for each of the network layer mapping to *R^{k x d}* instead of *R^{d}* for the case of *C1*. This means that the weight matrix for transforming the *equivalent* first order system is *k d x k d*, so that we need to learn 1/k^2 as many parameters to maintain the same embedding dimension when compared to *C1* smoothness.
+
+Finally, they also check (numerically) that the perturbation approach they take is valid when using a high order of smoothness. The perturbation expansion they want to validate is the following one:
+
+*x^{l+1} = x^{l} + sig^{l}(x^{l}) dl + O(dl^2)*
+
 
 
 
