@@ -13,10 +13,11 @@ NIPS 2017:
 
 read: 08/01/2019
 
+***
 
 NIPS 2018:
 
-**State Space Representations of Deep Neural Networks** [[pdf]](https://arxiv.org/pdf/1806.03751.pdf) [[myNotes]](https://github.com/tobias-liaudat/wikiTobi/wiki/Principles-of-Riemannian-Geometry-in-Neural-Networks)
+**State Space Representations of Deep Neural Networks** [[pdf]](https://arxiv.org/pdf/1806.03751.pdf) [[myNotes]](https://github.com/tobias-liaudat/wikiTobi/wiki/State-Space-Representations-of-Deep-Neural-Networks)
 
 *Michael Hauser, Sean Gunn, Samer Saab Jr, Asok Ray*
 
