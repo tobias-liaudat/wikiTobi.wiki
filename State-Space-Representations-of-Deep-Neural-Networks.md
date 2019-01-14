@@ -12,7 +12,7 @@ During the whole paper, only dense networks are treated.
 
 In this paper they formulate the state space model for a *Ck* smooth ResNet. They go through the steps for the general case and then in particular for k=3 to clarify the procedure.
 
-# Main result
+# Main results
 
 They check that by defining the state space model of *Ck* smoothness they can explain the behavior of some ResNets. In particular, why a *C1* architecture cannot linearly separate a given dataset while a *C2* architecture can. The first architecture has only one state variable while the second architecture has two, always maintaining the same number of layers and the width of the network.
 
