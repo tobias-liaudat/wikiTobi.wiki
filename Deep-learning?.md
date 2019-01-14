@@ -9,7 +9,9 @@
 
 *Michael Hauser, Asok Ray* (Link to Michael Hauser PhD thesis [here](https://etda.libraries.psu.edu/files/final_submissions/16818))
 
-read: 08/01/2019 // from: NIPS 2017
+read: 08/01/2019 
+
+From: NIPS 2017
 
 ***
 
@@ -17,5 +19,7 @@ read: 08/01/2019 // from: NIPS 2017
 
 *Michael Hauser, Sean Gunn, Samer Saab Jr, Asok Ray*
 
-read: 13/01/2019 // from: NIPS 2018
+read: 13/01/2019 
+
+From: NIPS 2018
 
