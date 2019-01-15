@@ -1,5 +1,6 @@
 # To start with:
 - A friendly and intuitive [blog](http://colah.github.io/) from Christopher Olah that cover many aspects of deep learning.
+- A [page](http://geometricdeeplearning.com/) that compiles tutorials, publications and code concerning *Geometric Deep Learning*.
 
 ***
 
