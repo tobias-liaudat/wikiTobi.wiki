@@ -50,12 +50,29 @@ This denoising formulation can also be seen as a generalization of the L1-TV den
 
 <img src="https://github.com/tobias-liaudat/wikiTobi/blob/master/images/optimal-transport/imaging-with-KR/KR-10.png" width="500" align="middle"> 
 
-Some characteristics of the KR-TV denoising:
+
+**Some characteristics of the KR-TV denoising:**
 
 - For small *lambda1* one recovers a constant solution (makes sense seeing the cascade formulation.
 - If parameters *lambda1* and *lambda2* are large enough one recovers the original noisy image.
-- The KR-TV has mass preservation in contrast to the L1-TV
+- The KR-TV has mass preservation in contrast to the L1-TV (the integral of *u_0* and the one of *u^~* the recovered image are the same or *int_{Sigma} u_0(x) dx = int_{Sigma} u^~(x) dx*).
+ 
+## Numerical solution
 
-<img src="https://github.com/tobias-liaudat/wikiTobi/blob/master/images/optimal-transport/imaging-with-KR/KR-9.png" width="300" align="middle"> 
+In this case they rely on the following formulation and on classical methods for solving convex-concave saddle point problems. «In our experiments we used the inertial forward-backward primal-dual method from [34] with a constant inertial parameter α.»
 
+<img src="https://github.com/tobias-liaudat/wikiTobi/blob/master/images/optimal-transport/imaging-with-KR/KR-9.png" width="450" align="middle"> 
+
+*[34] Dirk A. Lorenz and Thomas Pock. An accelerated forward-backward algorithm for monotone inclusions. arXiv preprint arXiv:1403.3522, 2014.*
+
+
+They do two experiments and compare the L1 norm of the estimated denoised image with the ground truth and the KR-TV does some better than the L1-TV. There is no other comparison with other methods (it would not be bad to test some other classic method).
+
+# Conclusions
+
+- « We find that the KR discrepancy can be seen as a generalization of the dual Lipschitz norm and the L1 norm, both of which can be derived from the Kantorovich-Rubinstein norm by letting one of the parameters go to infinity, respectively.» (*It is nice to link the L1-TV method with the optimal transport theory*)
+- « Moreover, we show that this specialization is in fact crucial for obtaining a model in which the solution conserves mass and that the model has a solution which preserves positivity.»
+- They also set a nice theoretical background in order to continue the study of KR-TV type of methods in other imaging applications.
+
+- Not very useful **yet**.
 
