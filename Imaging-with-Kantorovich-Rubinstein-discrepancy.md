@@ -2,24 +2,32 @@
 
 This paper proposes a new variational method for imaging (mostly denoising in this case) where the "energy" function reads:
 
-<img src="https://github.com/tobias-liaudat/wikiTobi/blob/master/images/optimal-transport/imaging-with-KR/KR-1.png" width="400" align="middle"> 
+<img src="https://github.com/tobias-liaudat/wikiTobi/blob/master/images/optimal-transport/imaging-with-KR/KR-1.png" width="350" align="middle"> 
 
-where
+where *u_0* is the observed noisy image, *u* is the denoised image, and:
 
-<img src="https://github.com/tobias-liaudat/wikiTobi/blob/master/images/optimal-transport/imaging-with-KR/KR-2.png" width="400" align="middle"> 
+<img src="https://github.com/tobias-liaudat/wikiTobi/blob/master/images/optimal-transport/imaging-with-KR/KR-2.png" width="500" align="middle"> 
 
-and is related to the Kantorovich-Rubinstein duality concerning the W_1(u,v) distance.
+and is related to the Kantorovich-Rubinstein duality concerning the W_1(u,v) distance as follows:
+
+<img src="https://github.com/tobias-liaudat/wikiTobi/blob/master/images/optimal-transport/imaging-with-KR/KR-3.png" width="450" align="middle"> 
+
+This expression can be used to define a norm:
+
+<img src="https://github.com/tobias-liaudat/wikiTobi/blob/master/images/optimal-transport/imaging-with-KR/KR-4.png" width="400" align="middle"> 
+
+and if we parametrize it we arrive to the KR norm:
+
+<img src="https://github.com/tobias-liaudat/wikiTobi/blob/master/images/optimal-transport/imaging-with-KR/KR-6.png" width="400" align="middle"> 
 
 
 
 
 
 
-<img src="https://github.com/tobias-liaudat/wikiTobi/blob/master/images/optimal-transport/imaging-with-KR/KR-3.png" width="300" align="middle"> 
 
-<img src="https://github.com/tobias-liaudat/wikiTobi/blob/master/images/optimal-transport/imaging-with-KR/KR-4.png" width="300" align="middle"> 
 
-<img src="https://github.com/tobias-liaudat/wikiTobi/blob/master/images/optimal-transport/imaging-with-KR/KR-6.png" width="300" align="middle"> 
+
 
 <img src="https://github.com/tobias-liaudat/wikiTobi/blob/master/images/optimal-transport/imaging-with-KR/KR-7.png" width="300" align="middle"> 
 
