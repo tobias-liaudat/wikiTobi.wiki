@@ -2,7 +2,7 @@
 
 - A [list](https://github.com/jnv/lists) of **awesome** papers of diverse topics.
 
-- A [github repo](https://academicpages.github.io/) for creating academic pages.Another [link](https://github.com/academicpages/academicpages.github.io).
+- A [github repo](https://academicpages.github.io/) for creating academic pages. Another [link](https://github.com/academicpages/academicpages.github.io).
 
 # Data science tours
 
